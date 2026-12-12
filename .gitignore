@@ -1,0 +1,28 @@
+# Ignore everything by default
+*
+
+# Allow directory traversal
+!*/
+
+# Reviewed documentation
+!README.md
+!.gitignore
+!*.md
+
+# Sensitive material
+*.log
+*.pem
+*.key
+*.pub
+*.pcap
+*.pcapng
+*.tar
+*.tar.gz
+*.zip
+*.bak
+.env
+.env.*
+.ssh/
+logs/
+backups/
+private/
